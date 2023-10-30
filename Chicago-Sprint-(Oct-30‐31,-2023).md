@@ -8,7 +8,7 @@ Judi Sohn, Jason Lantz, Michael Kolodner, Heath Parks, Jessica Rosenberg, Leigh 
 
 ## Future Contributions
 
-## Notes
+## Notes from Day 1
 ### Ways to frame the conversation
 1. Lifecycle of a project
 * Implementation phase
