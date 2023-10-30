@@ -1,8 +1,7 @@
 # Chicago Sprint (Oct 30-31, 2023)
 
 ## Project Team & Accomplishments
-Diverse, rich, dynamic consultation about common practices, challenges, and opportunities for deploying solutions on the Salesforce platform.  
-Built a foundation for a bridge to future practices.  Started a dialogue about what it looks like for our orgs and communities to move forward - beginning with what we know, and envisioning what might be.  We realize that there are so many personas and circumstances involved, and spent time identifying and defining opportunities, challenge, and circumstances for each, so we can help define what would be helpful for the community. 
+Diverse, rich, dynamic consultation about common practices, challenges, and opportunities for deploying solutions on the Salesforce platform. Built a foundation for a bridge to future practices.  Started a dialogue about what it looks like for our orgs and communities to move forward - beginning with what we know, and envisioning what might be.  We realize that there are so many personas and circumstances involved, and spent time identifying and defining opportunities, challenge, and circumstances for each, so we can help define what would be helpful for the community. 
 
 ## Contributors
 Judi Sohn, Jason Lantz, Michael Kolodner, Heath Parks, Jessica Rosenberg, Leigh Petersen, Daniel Gorton, Sita Kunz Samuel Kennet Rajkumar, Greg Brice, Ethan Norris, Cassie Supilowski, Tim Calalang, Akash Mishra, Taylor Moyer, Mary Pustejovsky, Kim Schaefges, David Reed, Arthur Price, David Cheng
