@@ -1,11 +1,11 @@
 ## Tools
-* [Code Builder (free instance of VSCode in the cloud)](https://developer.salesforce.com/tools/vscode/en/codebuilder/about)
+* [Code Builder](https://developer.salesforce.com/tools/vscode/en/codebuilder/about) - free instance of VSCode in the cloud
 * [Data Generation Toolkit](https://github.com/SFDO-Community-Sprints/DataGenerationToolkit)
 * [CumulusCI](https://cumulusci.readthedocs.io/en/stable/)
 * [D2X](https://launchpad.muselab.com/)
 * [Blue Canvas](BlueCanvas.io)
 * [Metecho](https://metecho.herokuapp.com/login) 
-* [SF Toolkit (to compare orgs)](https://www.mstsolutions.com/technical/salesforce-toolkit/)
+* [SF Toolkit](https://www.mstsolutions.com/technical/salesforce-toolkit/) - to compare orgs
 * [Metadata Coverage Report](https://developer.salesforce.com/docs/metadata-coverage) - shows components that are available via Metadata API, source tracking, etc. 
 
 ## Blogs, Articles
