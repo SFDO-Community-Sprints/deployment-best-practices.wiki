@@ -8,6 +8,27 @@ Judi Sohn, Jason Lantz, Michael Kolodner, Heath Parks, Jessica Rosenberg, Leigh 
 
 ## Future Contributions
 
+## Resources
+* Code Builder (free instance of VSCode in the cloud)
+https://developer.salesforce.com/tools/vscode/en/codebuilder/about
+https://trailhead.salesforce.com/content/learn/modules/code-builder-quick-look/get-to-know-code-builder
+* Data Generation Toolkit:
+https://github.com/SFDO-Community-Sprints/DataGenerationToolkit
+‘All About Sandboxes:
+https://sfdo-community-sprints.github.io/DataGenerationToolkit/DataGenGuide
+* CumulusCI
+https://cumulusci.readthedocs.io/en/stable/
+* D2X
+https://launchpad.muselab.com/
+* BlueCanvas.io
+* https://admin.salesforce.com/blog/2022/how-i-solved-it-enable-users-to-easily-log-into-sandboxes-directly-from-production
+* SF Toolkit (to compare orgs) https://www.mstsolutions.com/technical/salesforce-toolkit/
+* [Sandbox Seeding with OwnBackup](https://trailhead.salesforce.com/content/learn/modules/sandbox-seeding-with-ownbackup)
+* [Flow Testing: Step By Step](https://trailhead.salesforce.com/content/learn/modules/flow-testing-and-distribution)
+* [Prepare for Salesforce Releases](https://trailhead.salesforce.com/content/learn/trails/sf_release_prep)
+* [Determine Which Application Lifecycle Management Model Is Right for You](https://trailhead.salesforce.com/content/learn/trails/determine-which-application-lifecycle-management-model-is-right-for-you) 
+* [DevOps Center: Quick Look](https://trailhead.salesforce.com/content/learn/modules/devops-center-quick-look)
+* [Git and GitHub Basics](https://trailhead.salesforce.com/content/learn/modules/git-and-git-hub-basics)
 
 ## Notes from Day 1
 ### Ways to frame the conversation
@@ -145,27 +166,7 @@ Identify Reasons, Risks, steps for:
 3. Sandbox(es) with version control (such as DevOps Center, 3rd party tools)
 4. Scratch orgs
 
-### Resources
-* Code Builder (free instance of VSCode in the cloud)
-https://developer.salesforce.com/tools/vscode/en/codebuilder/about
-https://trailhead.salesforce.com/content/learn/modules/code-builder-quick-look/get-to-know-code-builder
-* Data Generation Toolkit:
-https://github.com/SFDO-Community-Sprints/DataGenerationToolkit
-‘All About Sandboxes:
-https://sfdo-community-sprints.github.io/DataGenerationToolkit/DataGenGuide
-* CumulusCI
-https://cumulusci.readthedocs.io/en/stable/
-* D2X
-https://launchpad.muselab.com/
-* BlueCanvas.io
-* https://admin.salesforce.com/blog/2022/how-i-solved-it-enable-users-to-easily-log-into-sandboxes-directly-from-production
-* SF Toolkit (to compare orgs) https://www.mstsolutions.com/technical/salesforce-toolkit/
-* [Sandbox Seeding with OwnBackup](https://trailhead.salesforce.com/content/learn/modules/sandbox-seeding-with-ownbackup)
-* [Flow Testing: Step By Step](https://trailhead.salesforce.com/content/learn/modules/flow-testing-and-distribution)
-* [Prepare for Salesforce Releases](https://trailhead.salesforce.com/content/learn/trails/sf_release_prep)
-* [Determine Which Application Lifecycle Management Model Is Right for You](https://trailhead.salesforce.com/content/learn/trails/determine-which-application-lifecycle-management-model-is-right-for-you) 
-* [DevOps Center: Quick Look](https://trailhead.salesforce.com/content/learn/modules/devops-center-quick-look)
-* [Git and GitHub Basics](https://trailhead.salesforce.com/content/learn/modules/git-and-git-hub-basics)
+
 
 ### DEMO TIME
 Jason Lanz, 2GP unlocked package deployment
