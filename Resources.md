@@ -6,6 +6,7 @@
 * [Blue Canvas](BlueCanvas.io)
 * [Metecho](https://metecho.herokuapp.com/login) 
 * [SF Toolkit (to compare orgs)](https://www.mstsolutions.com/technical/salesforce-toolkit/)
+* [Metadata Coverage Report](https://developer.salesforce.com/docs/metadata-coverage) - shows components that are available via Metadata API, source tracking, etc. 
 
 ## Blogs, Articles
 * [Salesforce Well-Architected](https://architect.salesforce.com/well-architected/overview)
