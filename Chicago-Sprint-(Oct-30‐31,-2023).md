@@ -122,20 +122,20 @@ _I’m starting a new Salesforce implementation project.  I have identified the 
 I want to build this project to be as much in-line with recommendations of Salesforce Well-Architected’s recommendations around [Adaptable](https://architect.salesforce.com/well-architected/adaptable/overview) → [Application Lifecycle Management](https://architect.salesforce.com/well-architected/adaptable/resilient#Application_Lifecycle_Management) and [Packageability](https://architect.salesforce.com/well-architected/adaptable/composable#Packageability) while ensuring that implementing , maintaining, and operating the process is affordable and accessible. 
 What exists today and what needs to be created to make this possible?_
 
-### Starting with a common nonprofit use case: 
+Starting with a common nonprofit use case: 
 * Custom object with 3 fields
 * When a Contact is created, a record in a custom object is automatically created, a task is created and assigned, an email is sent... Flow?
 * Only certain users should be allowed to do this action
 * We should be able to report on… (Custom report type?)
 * Some things tried/built in development may not be ultimately deployed
 
-### Who are we doing this for?
+Who are we doing this for?
 Identify Jobs To Be Done, Key Challenges / Limitations for:
 1. Solo admin
 2. Small team - admins & super users
 3. SI/Consultant (delivering changes to clients)
 
-### What are ways that we might deliver this? What are the characteristics of each path?
+What are ways that we might deliver this? What are the characteristics of each path?
 Identify Reasons, Risks, steps for:
 1. Making changes directly in Production
 2. Sandbox(es) with change sets
