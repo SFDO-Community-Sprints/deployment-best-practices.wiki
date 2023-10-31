@@ -157,6 +157,15 @@ https://sfdo-community-sprints.github.io/DataGenerationToolkit/DataGenGuide
 https://cumulusci.readthedocs.io/en/stable/
 * D2X
 https://launchpad.muselab.com/
+* BlueCanvas.io
+* https://admin.salesforce.com/blog/2022/how-i-solved-it-enable-users-to-easily-log-into-sandboxes-directly-from-production
+* SF Toolkit (to compare orgs) https://www.mstsolutions.com/technical/salesforce-toolkit/
+* [Sandbox Seeding with OwnBackup](https://trailhead.salesforce.com/content/learn/modules/sandbox-seeding-with-ownbackup)
+* [Flow Testing: Step By Step](https://trailhead.salesforce.com/content/learn/modules/flow-testing-and-distribution)
+* [Prepare for Salesforce Releases](https://trailhead.salesforce.com/content/learn/trails/sf_release_prep)
+* [Determine Which Application Lifecycle Management Model Is Right for You](https://trailhead.salesforce.com/content/learn/trails/determine-which-application-lifecycle-management-model-is-right-for-you) 
+* [DevOps Center: Quick Look](https://trailhead.salesforce.com/content/learn/modules/devops-center-quick-look)
+* [Git and GitHub Basics](https://trailhead.salesforce.com/content/learn/modules/git-and-git-hub-basics)
 
 ### DEMO TIME
 Jason Lanz, 2GP unlocked package deployment
@@ -263,7 +272,6 @@ Post-production bugs are logged in Jira
 * Challenge - executive leadership in governance, change management, development lifecycle processes, etc.  ‘Managing up’ - how to convince leadership to invest in DevOps.  Helping people understand the hidden costs of NOT implementing these things. 
 * IDEA: Hidden Cost calculator/template
 * Challenge: cannot accurately measure KPI, ROI if everyone is regularly inflating estimates to account for infrastructure/overhead
-
 
 
 
