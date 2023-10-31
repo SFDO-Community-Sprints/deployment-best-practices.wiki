@@ -4,7 +4,10 @@ Diverse, rich, dynamic consultation about common practices, challenges, and oppo
 # Contributors
 Judi Sohn, Jason Lantz, Michael Kolodner, Heath Parks, Jessica Rosenberg, Leigh Petersen, Daniel Gorton, Sita Kunz Samuel Kennet Rajkumar, Greg Brice, Ethan Norris, Cassie Supilowski, Tim Calalang, Akash Mishra, Taylor Moyer, Mary Pustejovsky, Kim Schaefges, David Reed, Arthur Price, David Cheng, Katy Porray
 
-# Future Contributions
+# Future Contributions / Next Steps
+1.  Continue conversations in Slack to translate concepts to experience
+2. 'Version Control for Admins' - community group/DF presentations
+3.  Recommendations matrix for different stages/paths
 
 ## Notes from Day 1
 ### Ways to frame the conversation
