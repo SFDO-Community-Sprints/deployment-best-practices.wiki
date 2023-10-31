@@ -167,6 +167,78 @@ _“I reserve the right to get smarter with new information!” - Kevin Bromer_
 
 Reviewed perspectives outlined from yesterday.  Decided to walk-through each processes - no judgment!! 
 
+### Perspective 1 - Solo admin (Heath)
+* Requirements gathering - ask questions!!  Understand metrics, and value that feature will add
+* Build - adds meaning in screen flows, like training docs, to guide users through the ‘why’ we are doing this.  Adds meaningful error handling in Flows.  Consider system access vs more restricted access in Flows.  Often using custom perm sets. 
+* Documentation - used to use Teams, now OneNote.  Lists all objects, components, permissions, separate tabs for projects.  Documents the what and the why, links to Flows, etc.  When ready to deploy, creates checklist for what to add to change set, etc. Ongoing process. 
+* Sandbox management - refreshes partial sandbox.  Setup data - mostly manually, or modifying existing data that came over in refresh. 
+* RESOURCE: Connected app for user management in sandboxes: https://admin.salesforce.com/blog/2022/how-i-solved-it-enable-users-to-easily-log-into-sandboxes-directly-from-production
+* IDEA: runbook/checklist for sandbox setup
+* Testing
+* Demo in sandbox - gets feedback 
+* Reports - starts creating meaningful data to show reports.  Naming conventions for reports/folders.  Admin vs end user report types - streamlines fields on report types for users.  Brand-new reports - creates in sandbox with fake data.  Tweaks to existing reports might be in prod. 
+* Gathers more feedback
+* Change management - how to communicate to staff, how to approach training, who needs to test.  Hard to include people in testing.  Ask for more feedback.  Decides when to release to production
+* Deployment - plans for after-hours deployment (not Friday!).  Change set based on documented components/steps along the way.  
+Post-deployment - validation test in Prod. Deletes test data. 
+
+### Perspective 2 -  Multiple admins / small team  (Cassie, Jake, Greg)
+* Sharing Runbook doc - team has been working on environment strategy since 2019
+* Team:
+5 person admin team with 5-9 years of experience
+Up until 5 years ago wasn’t organized with deployments
+Hired team member specific for devops
+No sprints - work is tracked in Cases and Jira tickets.  Team members self-assign.  Pair programming.  Standups 2x/week
+No governance board to prioritize requests, no product owners yet - most work is project-based
+* Takes notes on how long it takes for each step
+* Sandboxes
+Has both full and partial sandbox
+Seeds partial sandbox blank
+Uses Own Backup to anonymize data
+Justified it because of documenting how many hours it saves
+Tries to refresh both sandboxes on same cadence once a quarter - takes about a day (mostly with anonymization)
+Partial and Full are normally preview sandboxes - may have to re-create change set to go to Prod because of API
+RESOURCE: SF Toolkit (to compare orgs) https://www.mstsolutions.com/technical/salesforce-toolkit/
+* Future state - moving away from change sets
+What goes into personal vs project dev orgs, partial org
+Diagrams of current state and future state pipeline 
+Dev > Partial > Full > Prod
+Everything goes (or should go) through partial and full copy sandbox
+Challenge: deleting/cleaning up components in all environments
+Challenge: many requests are upgrading something that exists, rather than net-new projects
+* General team guidelines
+No new work in Full Copy - bugs should be fixed in partial/dev and re-deployed
+All work passes through Partial and Full (Pardot is exception)
+Keep partial data realistic, except when doing negative testing
+No new data creation in Full except as part of testing create functions
+Active work should not sit in partial/full for more than a few days
+* Change sets - named for Jira ticket 
+Uses Audit trail
+RESOURCE: ORGanizer for Salesforce (Chrome extension) 
+‘Add to Change Set and add again’
+Also viewing editing any fields on a record https://chrome.google.com/webstore/detail/organizer-for-salesforce/lojdmgdchjcfnmkmodggbaafecagllnh
+Can often reuse change set between environments - but not if on different release versions
+Deploy as needed
+* Exempted from deployment pipeline
+Reports
+Permission assignments, user assignments (gone back and forth) - assume will be caught by refresh
+Challenge: adding a field (add to report types, or leave off?  What if field needs to be walked back?)
+* Feedback from team about DevOps center
+What about manual changes
+Profiles
+RESOURCE: BlueCanvas.io
+Hard to test DevOps center in sandboxes before enabling in Prod.  Spinning up a scratch org may be a barrier
+* Testing
+Try to document testing scenarios in Jira tickets
+Rarely live testing in Prod.  Usually view only validation
+Challenge: test users in different environments (permissions/access necessary for testing, but then may show up on reports, etc.  Esp for integrations/3rd party app testing.)
+* Hotfixes 
+May change in prod and backfill to other environments, or backwards change set between pipeline environments
+Post-production bugs are logged in Jira
+* Business processes & translating to Salesforce
+* Governance, prioritization, will we need this in 3 years?
+* Challenge - how to learn best practices, how to use change sets in a practical way, etc.  Sometimes re-build things in Prod after building in Sandbox.  
+* Challenge - coming into existing org, finding documentation, history, why things were built.  Also, finding documentation of things that were built by consultancies, implementation partners, etc. 
 
 
 
