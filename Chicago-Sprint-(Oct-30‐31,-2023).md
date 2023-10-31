@@ -274,5 +274,10 @@ Post-production bugs are logged in Jira
 * IDEA: Hidden Cost calculator/template
 * Challenge: cannot accurately measure KPI, ROI if everyone is regularly inflating estimates to account for infrastructure/overhead
 
+### Perspective 4 - Developer Tooling / Product Delivery Model (Jason)
+* Org development model, package development model (see https://trailhead.salesforce.com/content/learn/trails/determine-which-application-lifecycle-management-model-is-right-for-you).  Challenge with org development = dealing with full complexity of org, all the time.  Challenge with Package development = developing on an island; separated from environments that will use/run packages
+* New idea: dynamic delivery.  Instead of one trial version, what if we could preconfigure based on target org?  Requires composable solutions, tooling to combine and deliver.  
+* (Jason sharing slides)
+* 
 
 
