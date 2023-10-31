@@ -162,6 +162,12 @@ https://launchpad.muselab.com/
 Jason Lanz, 2GP unlocked package deployment
 
 
+## Notes from Day 2
+_“I reserve the right to get smarter with new information!” - Kevin Bromer_
+
+Reviewed perspectives outlined from yesterday.  Decided to walk-through each processes - no judgment!! 
+
+
 
 
 
