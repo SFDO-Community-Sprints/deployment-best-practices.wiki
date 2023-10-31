@@ -195,56 +195,18 @@ Post-deployment - validation test in Prod. Deletes test data.
 ### Perspective 2 -  Multiple admins / small team  (Cassie, Jake, Greg)
 * Sharing Runbook doc - team has been working on environment strategy since 2019
 * Team:
-5 person admin team with 5-9 years of experience
-Up until 5 years ago wasn’t organized with deployments
-Hired team member specific for devops
-No sprints - work is tracked in Cases and Jira tickets.  Team members self-assign.  Pair programming.  Standups 2x/week
-No governance board to prioritize requests, no product owners yet - most work is project-based
+5 person admin team with 5-9 years of experience.  Up until 5 years ago wasn’t organized with deployments.  Hired team member specific for devops.  No sprints - work is tracked in Cases and Jira tickets.  Team members self-assign.  Pair programming.  Standups 2x/week.  No governance board to prioritize requests, no product owners yet - most work is project-based
 * Takes notes on how long it takes for each step
-* Sandboxes
-Has both full and partial sandbox
-Seeds partial sandbox blank
-Uses Own Backup to anonymize data
-Justified it because of documenting how many hours it saves
-Tries to refresh both sandboxes on same cadence once a quarter - takes about a day (mostly with anonymization)
-Partial and Full are normally preview sandboxes - may have to re-create change set to go to Prod because of API
-RESOURCE: SF Toolkit (to compare orgs) https://www.mstsolutions.com/technical/salesforce-toolkit/
-* Future state - moving away from change sets
-What goes into personal vs project dev orgs, partial org
-Diagrams of current state and future state pipeline 
-Dev > Partial > Full > Prod
-Everything goes (or should go) through partial and full copy sandbox
-Challenge: deleting/cleaning up components in all environments
-Challenge: many requests are upgrading something that exists, rather than net-new projects
-* General team guidelines
-No new work in Full Copy - bugs should be fixed in partial/dev and re-deployed
-All work passes through Partial and Full (Pardot is exception)
-Keep partial data realistic, except when doing negative testing
-No new data creation in Full except as part of testing create functions
-Active work should not sit in partial/full for more than a few days
-* Change sets - named for Jira ticket 
-Uses Audit trail
-RESOURCE: ORGanizer for Salesforce (Chrome extension) 
-‘Add to Change Set and add again’
-Also viewing editing any fields on a record https://chrome.google.com/webstore/detail/organizer-for-salesforce/lojdmgdchjcfnmkmodggbaafecagllnh
-Can often reuse change set between environments - but not if on different release versions
-Deploy as needed
-* Exempted from deployment pipeline
-Reports
-Permission assignments, user assignments (gone back and forth) - assume will be caught by refresh
-Challenge: adding a field (add to report types, or leave off?  What if field needs to be walked back?)
-* Feedback from team about DevOps center
-What about manual changes
-Profiles
-RESOURCE: BlueCanvas.io
-Hard to test DevOps center in sandboxes before enabling in Prod.  Spinning up a scratch org may be a barrier
-* Testing
-Try to document testing scenarios in Jira tickets
-Rarely live testing in Prod.  Usually view only validation
-Challenge: test users in different environments (permissions/access necessary for testing, but then may show up on reports, etc.  Esp for integrations/3rd party app testing.)
-* Hotfixes 
-May change in prod and backfill to other environments, or backwards change set between pipeline environments
-Post-production bugs are logged in Jira
+* Sandboxes - Has both full and partial sandbox.  Seeds partial sandbox blank.  Uses Own Backup to anonymize data.  Justified it because of documenting how many hours it saves.  Tries to refresh both sandboxes on same cadence once a quarter - takes about a day (mostly with anonymization).  Partial and Full are normally preview sandboxes - may have to re-create change set to go to Prod because of API.  RESOURCE: SF Toolkit (to compare orgs) https://www.mstsolutions.com/technical/salesforce-toolkit/
+* Future state - moving away from change sets.  Discussing what goes into personal vs project dev orgs, partial org, etc.  Diagrams of current state and future state pipeline (Dev > Partial > Full > Prod).  Everything goes (or should go) through partial and full copy sandbox. 
+ Challenge: deleting/cleaning up components in all environments.  Challenge: many requests are upgrading something that exists, rather than net-new projects.  
+* General team guidelines - No new work in Full Copy - bugs should be fixed in partial/dev and re-deployed. All work passes through Partial and Full (Pardot is exception). Keep partial data realistic, except when doing negative testing.  No new data creation in Full except as part of testing create functions.  Active work should not sit in partial/full for more than a few days. 
+* Change sets - named for Jira ticket. Uses Audit trail to check changes.  RESOURCE: ORGanizer for Salesforce (Chrome extension) - ‘Add to Change Set and add again’ button.  Also viewing editing any fields on a record https://chrome.google.com/webstore/detail/organizer-for-salesforce/lojdmgdchjcfnmkmodggbaafecagllnh.  Can often reuse change set between environments - but not if on different release versions. 
+ Deploy as needed
+* Exempted from deployment pipeline - reports, permission assignments, user assignments (gone back and forth - assume will be caught by refresh).  Challenge: adding a field (add to report types, or leave off?  What if field needs to be walked back?)
+* Feedback from team about DevOps center - What about manual changes? Profiles. RESOURCE: BlueCanvas.io. Hard to test DevOps center in sandboxes before enabling in Prod.  Spinning up a scratch org may be a barrier. 
+* Testing - Try to document testing scenarios in Jira tickets. Rarely live testing in Prod.  Usually view only validation. Challenge: test users in different environments (permissions/access necessary for testing, but then may show up on reports, etc.  Esp for integrations/3rd party app testing.)
+* Hotfixes - May change in prod and backfill to other environments, or backwards change set between pipeline environments. Post-production bugs are logged in Jira. 
 * Business processes & translating to Salesforce
 * Governance, prioritization, will we need this in 3 years?
 * Challenge - how to learn best practices, how to use change sets in a practical way, etc.  Sometimes re-build things in Prod after building in Sandbox.  
