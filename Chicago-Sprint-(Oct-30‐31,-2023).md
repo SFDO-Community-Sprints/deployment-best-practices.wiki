@@ -9,6 +9,7 @@ Judi Sohn, Jason Lantz, Michael Kolodner, Heath Parks, Jessica Rosenberg, Leigh 
 2. 'Version Control for Admins' - community group/DF presentations
 3. Recommendations matrix for different stages/paths
 4. Gather other perspectives/personas.  Survey? 
+5. Continue to add to Resources page.  New Trailmix?
 
 ## Notes from Day 1
 ### Ways to frame the conversation
