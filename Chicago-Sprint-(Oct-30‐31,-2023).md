@@ -240,6 +240,29 @@ Post-production bugs are logged in Jira
 * Challenge - how to learn best practices, how to use change sets in a practical way, etc.  Sometimes re-build things in Prod after building in Sandbox.  
 * Challenge - coming into existing org, finding documentation, history, why things were built.  Also, finding documentation of things that were built by consultancies, implementation partners, etc. 
 
+### Perspective 3 - Consulting partner / SI (Judi, Mary, Arthur)
+
+* Starts from user story (as a... I want to… so I can…) with acceptance criteria.  Approval process, time estimation (revisit estimations in retros).  
+* Default recommendations to standard functionality first - burden to show why this won’t work, before exploring customizations. 
+* Net-new orgs have been done directly in production before… Challenge is no history of changes.  Challenge has been cleaning up elements that weren’t part of final solution. Moving toward using sandboxes as default process. 
+* No 3rd party tooling for deployments
+* SI also has a 2GP managed package offering - uses CCI.  Team is savvy with CCI/GitHub
+* Individuals have persistent orgs as demo orgs - starting to use scratch orgs from repo, spin up and use as needed
+* Challenge: many nonprofits do not have full sandbox
+* Challenge: opportunities/resources/information may be shared informally via community, some orgs/users do not know how to access (i.e. MVP Slack Channel, Twitter, etc.)
+* Challenge: sandbox seeding
+* Benefit of source-tracking is to see history of changes, in context, tied to requirements.  Can separate from user-facing documentation (help text, descriptions, etc)
+* Benefit of version control - in addition to history of changes, can also implement controls and governance around future changes. 
+* Development industry standard (outside Salesforce) is infrastructure as code - everything needed to run, deploy, provision applications is stored in code (instead of manual processes).  Hard to do with Salesforce.  
+* Nonprofit SI perspective - ‘we are guests in your home’.  
+* Another SI perspective (Arthur) - start with partnership, what is your process, will embed in local team. If smaller teams, will offer processes as model, will train on final steps of deployment, etc. 
+* Uses scratch orgs, especially when devs are involved
+* Agile practices can help give structure to deployment processes (sprints, discovery/acceptance, testing, deployment cadence)
+* May bill by sprint vs by hour.  Discussion - how does business model / billing model incentivize (or disincentivize) finding efficiencies in workflows / improving workflow processes?
+* Challenge - organizations hiring dedicated Admins who can take over / maintain processes after SI engagement ends
+* Challenge - executive leadership in governance, change management, development lifecycle processes, etc.  ‘Managing up’ - how to convince leadership to invest in DevOps.  Helping people understand the hidden costs of NOT implementing these things. 
+* IDEA: Hidden Cost calculator/template
+* Challenge: cannot accurately measure KPI, ROI if everyone is regularly inflating estimates to account for infrastructure/overhead
 
 
 
