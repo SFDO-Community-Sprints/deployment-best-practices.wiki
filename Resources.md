@@ -1,22 +1,17 @@
 ## Resources
 * [Salesforce Well-Architected](https://architect.salesforce.com/well-architected/overview)
-* Code Builder (free instance of VSCode in the cloud)
-https://developer.salesforce.com/tools/vscode/en/codebuilder/about
-https://trailhead.salesforce.com/content/learn/modules/code-builder-quick-look/get-to-know-code-builder
-* Data Generation Toolkit:
-https://github.com/SFDO-Community-Sprints/DataGenerationToolkit
-‘All About Sandboxes:
-https://sfdo-community-sprints.github.io/DataGenerationToolkit/DataGenGuide
-* CumulusCI
-https://cumulusci.readthedocs.io/en/stable/
-* D2X
-https://launchpad.muselab.com/
-* BlueCanvas.io
-* https://admin.salesforce.com/blog/2022/how-i-solved-it-enable-users-to-easily-log-into-sandboxes-directly-from-production
+* [Code Builder (free instance of VSCode in the cloud)](https://developer.salesforce.com/tools/vscode/en/codebuilder/about)
+* [Data Generation Toolkit](https://github.com/SFDO-Community-Sprints/DataGenerationToolkit)
+* [‘All About Sandboxes](https://sfdo-community-sprints.github.io/DataGenerationToolkit/DataGenGuide)
+* [CumulusCI](https://cumulusci.readthedocs.io/en/stable/)
+* [D2X](https://launchpad.muselab.com/)
+* [Blue Canvas](BlueCanvas.io)
+* [Enable Users to easily log into sandboxes directly from production](https://admin.salesforce.com/blog/2022/how-i-solved-it-enable-users-to-easily-log-into-sandboxes-directly-from-production)
 * [Metecho](https://metecho.herokuapp.com/login) 
-* SF Toolkit (to compare orgs) https://www.mstsolutions.com/technical/salesforce-toolkit/
+* [SF Toolkit (to compare orgs)](https://www.mstsolutions.com/technical/salesforce-toolkit/)
 
 ## Trailhead Modules
+* [Get To Know Code Builder](https://trailhead.salesforce.com/content/learn/modules/code-builder-quick-look/get-to-know-code-builder)
 * [Sandbox Seeding with OwnBackup](https://trailhead.salesforce.com/content/learn/modules/sandbox-seeding-with-ownbackup)
 * [Flow Testing: Step By Step](https://trailhead.salesforce.com/content/learn/modules/flow-testing-and-distribution)
 * [Prepare for Salesforce Releases](https://trailhead.salesforce.com/content/learn/trails/sf_release_prep)
