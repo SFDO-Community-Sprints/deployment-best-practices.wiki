@@ -8,4 +8,4 @@ As of November 2023, the group is just getting off the ground. Interested in joi
 
 ## Notes
 - [Chicago Sprint (Oct 30‐31, 2023)](https://github.com/SFDO-Community-Sprints/deployment-best-practices/wiki/Chicago-Sprint-(Oct-30%E2%80%9031,-2023))
-- Core Team Meeting (November 15, 2023)
+- [Core Team Meeting (November 15, 2023)](https://github.com/SFDO-Community-Sprints/deployment-best-practices/wiki/Core-Team-Meeting-(2023-11-15))
